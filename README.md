@@ -13,7 +13,7 @@ A modular collection of lightweight, production-tested Python automation tools f
 ## Quick Start
 
 ```bash
-git clone https://github.com/4techno/python-automation-toolkit.git
+git clone https://github.com/4techengineering/python-automation-toolkit.git
 cd python-automation-toolkit
 pip install psutil requests
 ```
